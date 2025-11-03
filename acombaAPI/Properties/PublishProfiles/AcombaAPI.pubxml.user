@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit http://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>C:\Users\Dev\Desktop\project\GN-API-ACOMBA\Publish</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Areas/HelpPage/HelpPage.css">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/Api.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/ApiGroup.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/CollectionModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/ComplexTypeModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/DictionaryModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/EnumTypeModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/HelpPageApiModel.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/ImageSample.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/InvalidSample.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/KeyValuePairModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/ModelDescriptionLink.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/Parameters.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/Samples.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/SimpleTypeModelDescription.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/DisplayTemplates/TextSample.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/Index.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Help/ResourceModel.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Shared/_Layout.cshtml">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/Web.config">
+      <publishTime>11/26/2018 12:33:26</publishTime>
+    </File>
+    <File Include="Areas/HelpPage/Views/_ViewStart.cshtml">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="bin/acombaAPI.dll">
+      <publishTime>12/20/2021 12:02:15</publishTime>
+    </File>
+    <File Include="bin/acombaAPI.pdb">
+      <publishTime>12/20/2021 12:02:15</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="bin/fr/Sage_SA.ResourcePool.resources.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/JWT.dll">
+      <publishTime>11/26/2018 12:41:15</publishTime>
+    </File>
+    <File Include="bin/log4net.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/MySql.Data.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>11/26/2018 12:40:22</publishTime>
+    </File>
+    <File Include="bin/Sage.CloudServices.Client.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.CloudServices.Client.UI.dll">
+      <publishTime>12/07/2020 00:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.Collaboration.Common.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.Collaboration.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.Framework.Common.UI.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.Logger.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.OneExtra.API.Plugin.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.SBD.ACS.Framework.BusinessLogic.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.SBD.ACS.Framework.Common.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.SBD.ACS.Framework.DataAccess.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.SBD.ACS.Framework.DataTypes.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage.SBD.ACS.SagePaymentSolutions.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Common.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.DataAccess.Custom.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.DataAccess.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.DataTypes.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.DataViewer.Domain.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.DataViewer.RawData.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Domain.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Domain.Entities.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Domain.Utility.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Framework.Domain.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Logger.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.ResourcePool.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.ResourcePool.Image.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.SageOneExtraPlugin.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.SDK.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.WebService.Data.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.WebService.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/Sage_SA.Work.dll">
+      <publishTime>12/06/2018 23:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.Formatting.dll">
+      <publishTime>11/26/2018 12:33:25</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.dll">
+      <publishTime>11/26/2018 12:33:25</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.WebHost.dll">
+      <publishTime>11/26/2018 12:33:25</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>11/26/2018 12:33:23</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>11/26/2018 12:33:24</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>03/13/2019 09:01:09</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>11/26/2018 12:33:21</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.js">
+      <publishTime>11/26/2018 12:33:23</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.js">
+      <publishTime>11/26/2018 12:33:22</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.map">
+      <publishTime>11/26/2018 12:33:22</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.6.2.js">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="Scripts/respond.js">
+      <publishTime>11/26/2018 12:33:28</publishTime>
+    </File>
+    <File Include="Scripts/respond.min.js">
+      <publishTime>11/26/2018 12:33:28</publishTime>
+    </File>
+    <File Include="Scripts/_references.js">
+      <publishTime>11/26/2018 12:33:27</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>11/26/2018 12:33:20</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>04/20/2021 10:54:06</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
